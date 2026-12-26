@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T16:53:35Z",
+  "generated": "2026-12-26T01:30:19Z",
   "source": "U.S. CFTC Commitments of Traders",
   "start_year": 2018,
   "summary_window": 52,
@@ -22,12 +22,12 @@
         "legacy",
         "tff"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": -46234,
-        "wow": -8649,
-        "z": -0.27,
-        "cot_index": 75.2
+        "net": -112151,
+        "wow": -65917,
+        "z": -1.81,
+        "cot_index": 46.8
       }
     },
     {
@@ -38,12 +38,12 @@
         "legacy",
         "tff"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": 22343,
-        "wow": 4912,
-        "z": 0.42,
-        "cot_index": 63.3
+        "net": 41209,
+        "wow": 18866,
+        "z": 1.51,
+        "cot_index": 82.6
       }
     },
     {
@@ -54,12 +54,12 @@
         "legacy",
         "tff"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": 2631,
-        "wow": 478,
-        "z": 0.14,
-        "cot_index": 41.2
+        "net": 400,
+        "wow": -2231,
+        "z": -0.76,
+        "cot_index": 33.7
       }
     },
     {
@@ -70,12 +70,12 @@
         "legacy",
         "tff"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": -17046,
-        "wow": 8305,
-        "z": 0.74,
-        "cot_index": 65.3
+        "net": -51252,
+        "wow": -34206,
+        "z": -2.66,
+        "cot_index": 33.8
       }
     },
     {
@@ -86,12 +86,12 @@
         "legacy",
         "tff"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": 4038,
-        "wow": -302,
-        "z": -0.25,
-        "cot_index": 69.5
+        "net": 2362,
+        "wow": -1676,
+        "z": -1.29,
+        "cot_index": 45.6
       }
     },
     {
@@ -102,12 +102,12 @@
         "legacy",
         "tff"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": -22680,
-        "wow": 568,
-        "z": -0.05,
-        "cot_index": 97.0
+        "net": -24140,
+        "wow": -1460,
+        "z": -0.27,
+        "cot_index": 95.1
       }
     },
     {
@@ -134,12 +134,12 @@
         "legacy",
         "tff"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": -80294,
-        "wow": -4539,
-        "z": 0.0,
-        "cot_index": 22.9
+        "net": -83079,
+        "wow": -2785,
+        "z": 0.08,
+        "cot_index": 22.1
       }
     },
     {
@@ -150,12 +150,12 @@
         "legacy",
         "tff"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": -10105,
-        "wow": 3275,
-        "z": 0.22,
-        "cot_index": 100.0
+        "net": -20938,
+        "wow": -10833,
+        "z": -0.89,
+        "cot_index": 88.8
       }
     },
     {
@@ -166,12 +166,12 @@
         "legacy",
         "tff"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": 4824,
-        "wow": -9954,
-        "z": -0.29,
-        "cot_index": 55.5
+        "net": 17512,
+        "wow": 12688,
+        "z": 0.37,
+        "cot_index": 59.7
       }
     },
     {
@@ -182,12 +182,12 @@
         "legacy",
         "tff"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": -88451,
-        "wow": -9489,
-        "z": -0.5,
-        "cot_index": 35.6
+        "net": -99527,
+        "wow": -11076,
+        "z": -0.59,
+        "cot_index": 31.5
       }
     },
     {
@@ -198,12 +198,12 @@
         "legacy",
         "tff"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": -126089,
-        "wow": -4041,
-        "z": -0.14,
-        "cot_index": 24.6
+        "net": -138684,
+        "wow": -12595,
+        "z": -0.55,
+        "cot_index": 18.8
       }
     },
     {
@@ -214,12 +214,12 @@
         "legacy",
         "tff"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": -20840,
-        "wow": 2868,
-        "z": 0.62,
-        "cot_index": 58.2
+        "net": -21578,
+        "wow": -738,
+        "z": -0.3,
+        "cot_index": 55.4
       }
     },
     {
@@ -230,12 +230,12 @@
         "legacy",
         "tff"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": -45911,
-        "wow": 362,
-        "z": 0.05,
-        "cot_index": 25.5
+        "net": -45021,
+        "wow": 890,
+        "z": 0.12,
+        "cot_index": 26.6
       }
     },
     {
@@ -246,11 +246,11 @@
         "legacy",
         "tff"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": -25039,
-        "wow": -52236,
-        "z": -4.53,
+        "net": -25755,
+        "wow": -716,
+        "z": 0.17,
         "cot_index": 0.0
       }
     },
@@ -262,12 +262,12 @@
         "legacy",
         "tff"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": 18230,
-        "wow": 387,
-        "z": 0.1,
-        "cot_index": 3.1
+        "net": 20488,
+        "wow": 2258,
+        "z": 0.28,
+        "cot_index": 7.1
       }
     },
     {
@@ -278,12 +278,12 @@
         "legacy",
         "tff"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": 17617,
-        "wow": 115,
-        "z": -0.1,
-        "cot_index": 83.1
+        "net": 18371,
+        "wow": 754,
+        "z": 0.11,
+        "cot_index": 85.7
       }
     },
     {
@@ -294,12 +294,12 @@
         "legacy",
         "tff"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": 4525,
-        "wow": -21830,
-        "z": -0.74,
-        "cot_index": 85.6
+        "net": 18365,
+        "wow": 13840,
+        "z": 0.46,
+        "cot_index": 90.9
       }
     },
     {
@@ -310,12 +310,12 @@
         "legacy",
         "tff"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": -373600,
-        "wow": 36262,
-        "z": 1.67,
-        "cot_index": 20.7
+        "net": -356066,
+        "wow": 17534,
+        "z": 0.84,
+        "cot_index": 30.8
       }
     },
     {
@@ -326,12 +326,12 @@
         "legacy",
         "tff"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": -673617,
-        "wow": 25279,
-        "z": 0.3,
-        "cot_index": 75.3
+        "net": -733206,
+        "wow": -59589,
+        "z": -0.85,
+        "cot_index": 64.7
       }
     },
     {
@@ -342,12 +342,12 @@
         "legacy",
         "tff"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": -217292,
-        "wow": 6833,
-        "z": 0.15,
-        "cot_index": 25.2
+        "net": -216094,
+        "wow": 1198,
+        "z": -0.0,
+        "cot_index": 19.6
       }
     },
     {
@@ -358,12 +358,12 @@
         "legacy",
         "tff"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": -1341336,
-        "wow": -23242,
-        "z": -0.41,
-        "cot_index": 69.7
+        "net": -1475758,
+        "wow": -134422,
+        "z": -1.47,
+        "cot_index": 58.5
       }
     },
     {
@@ -374,12 +374,12 @@
         "legacy",
         "tff"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": -1001271,
-        "wow": -50115,
-        "z": -0.67,
-        "cot_index": 78.0
+        "net": -936076,
+        "wow": 65195,
+        "z": 0.66,
+        "cot_index": 84.9
       }
     },
     {
@@ -390,12 +390,12 @@
         "legacy",
         "tff"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": -134389,
-        "wow": 81840,
-        "z": 0.99,
-        "cot_index": 33.4
+        "net": -98589,
+        "wow": 35800,
+        "z": 0.46,
+        "cot_index": 37.7
       }
     },
     {
@@ -406,11 +406,11 @@
         "legacy",
         "tff"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": -2056452,
-        "wow": 81144,
-        "z": 0.73,
+        "net": -2107830,
+        "wow": -51378,
+        "z": -0.09,
         "cot_index": 36.1
       }
     },
@@ -422,12 +422,12 @@
         "legacy",
         "tff"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": -364779,
-        "wow": -90655,
-        "z": -1.65,
-        "cot_index": 6.1
+        "net": -361081,
+        "wow": 3698,
+        "z": 0.05,
+        "cot_index": 0.7
       }
     },
     {
@@ -438,12 +438,12 @@
         "legacy",
         "tff"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": -1075,
-        "wow": -1311,
-        "z": -1.87,
-        "cot_index": 0.0
+        "net": 739,
+        "wow": 1814,
+        "z": 2.42,
+        "cot_index": 36.4
       }
     },
     {
@@ -454,12 +454,12 @@
         "legacy",
         "tff"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": 903,
-        "wow": -925,
-        "z": -1.14,
-        "cot_index": 9.6
+        "net": 1606,
+        "wow": 703,
+        "z": 0.94,
+        "cot_index": 24.1
       }
     },
     {
@@ -470,12 +470,12 @@
         "legacy",
         "tff"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": 30,
-        "wow": 150,
-        "z": 0.53,
-        "cot_index": 6.9
+        "net": 280,
+        "wow": 250,
+        "z": 0.81,
+        "cot_index": 18.3
       }
     },
     {
@@ -486,12 +486,12 @@
         "legacy",
         "tff"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": 995,
-        "wow": 184,
-        "z": 0.8,
-        "cot_index": 38.4
+        "net": 799,
+        "wow": -196,
+        "z": -0.89,
+        "cot_index": 16.1
       }
     },
     {
@@ -502,12 +502,12 @@
         "legacy",
         "disagg"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": 168557,
-        "wow": 844,
-        "z": 0.18,
-        "cot_index": 17.3
+        "net": 169813,
+        "wow": 1256,
+        "z": 0.2,
+        "cot_index": 18.6
       }
     },
     {
@@ -518,12 +518,12 @@
         "legacy",
         "disagg"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": 13527,
-        "wow": -378,
-        "z": 0.03,
-        "cot_index": 4.6
+        "net": 11837,
+        "wow": -1690,
+        "z": -0.7,
+        "cot_index": 0.0
       }
     },
     {
@@ -534,11 +534,11 @@
         "legacy",
         "disagg"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": 13729,
-        "wow": 286,
-        "z": 0.18,
+        "net": 13788,
+        "wow": 59,
+        "z": 0.13,
         "cot_index": 6.6
       }
     },
@@ -550,11 +550,11 @@
         "legacy",
         "disagg"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": 1979,
-        "wow": -294,
-        "z": 0.03,
+        "net": 1233,
+        "wow": -746,
+        "z": -0.3,
         "cot_index": 0.0
       }
     },
@@ -566,12 +566,12 @@
         "legacy",
         "disagg"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": -13202,
-        "wow": -210,
-        "z": 0.07,
-        "cot_index": 0.0
+        "net": -12797,
+        "wow": 405,
+        "z": 0.98,
+        "cot_index": 2.8
       }
     },
     {
@@ -582,12 +582,12 @@
         "legacy",
         "disagg"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": 28824,
-        "wow": -3184,
-        "z": -0.15,
-        "cot_index": 0.0
+        "net": 30039,
+        "wow": 1215,
+        "z": 0.11,
+        "cot_index": 0.6
       }
     },
     {
@@ -598,12 +598,12 @@
         "legacy",
         "disagg"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": -37350,
-        "wow": 4573,
-        "z": 0.58,
-        "cot_index": 29.9
+        "net": -36605,
+        "wow": 745,
+        "z": 0.11,
+        "cot_index": 31.7
       }
     },
     {
@@ -614,12 +614,12 @@
         "legacy",
         "disagg"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": 251243,
-        "wow": 546,
-        "z": -0.12,
-        "cot_index": 73.8
+        "net": 245548,
+        "wow": -5695,
+        "z": -1.58,
+        "cot_index": 66.4
       }
     },
     {
@@ -630,12 +630,12 @@
         "legacy",
         "disagg"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": 6221,
-        "wow": -1765,
-        "z": -0.57,
-        "cot_index": 27.3
+        "net": 9148,
+        "wow": 2927,
+        "z": 1.09,
+        "cot_index": 38.5
       }
     },
     {
@@ -646,12 +646,12 @@
         "legacy",
         "disagg"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": 69946,
-        "wow": 1903,
-        "z": 0.35,
-        "cot_index": 44.3
+        "net": 71302,
+        "wow": 1356,
+        "z": 0.25,
+        "cot_index": 46.9
       }
     },
     {
@@ -662,11 +662,11 @@
         "legacy",
         "disagg"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": -79595,
-        "wow": -31784,
-        "z": -0.49,
+        "net": -92867,
+        "wow": -13272,
+        "z": -0.18,
         "cot_index": 0.0
       }
     },
@@ -678,12 +678,12 @@
         "legacy",
         "disagg"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": 140302,
-        "wow": -13715,
-        "z": -0.51,
-        "cot_index": 37.0
+        "net": 142669,
+        "wow": 2367,
+        "z": 0.08,
+        "cot_index": 38.0
       }
     },
     {
@@ -694,12 +694,12 @@
         "legacy",
         "disagg"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": -61210,
-        "wow": -3399,
-        "z": -0.26,
-        "cot_index": 27.5
+        "net": -54658,
+        "wow": 6552,
+        "z": 0.46,
+        "cot_index": 33.0
       }
     },
     {
@@ -710,11 +710,11 @@
         "legacy",
         "disagg"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": -37367,
-        "wow": -1806,
-        "z": -0.18,
+        "net": -38103,
+        "wow": -736,
+        "z": -0.01,
         "cot_index": 0.0
       }
     },
@@ -726,12 +726,12 @@
         "legacy",
         "disagg"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": 140733,
-        "wow": -19033,
-        "z": -1.02,
-        "cot_index": 66.6
+        "net": 145064,
+        "wow": 4331,
+        "z": 0.07,
+        "cot_index": 68.4
       }
     },
     {
@@ -742,12 +742,12 @@
         "legacy",
         "disagg"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": 18455,
-        "wow": -6026,
-        "z": -0.51,
-        "cot_index": 34.0
+        "net": 18283,
+        "wow": -172,
+        "z": -0.11,
+        "cot_index": 31.1
       }
     },
     {
@@ -758,12 +758,12 @@
         "legacy",
         "disagg"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": 93776,
-        "wow": 1159,
-        "z": -0.12,
-        "cot_index": 80.2
+        "net": 94762,
+        "wow": 986,
+        "z": -0.14,
+        "cot_index": 80.7
       }
     },
     {
@@ -774,12 +774,12 @@
         "legacy",
         "disagg"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": 6852,
-        "wow": -948,
-        "z": -0.15,
-        "cot_index": 3.3
+        "net": 11372,
+        "wow": 4520,
+        "z": 1.12,
+        "cot_index": 20.2
       }
     },
     {
@@ -790,12 +790,12 @@
         "legacy",
         "disagg"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": -14770,
-        "wow": -1573,
-        "z": -0.32,
-        "cot_index": 33.0
+        "net": -7950,
+        "wow": 6820,
+        "z": 1.73,
+        "cot_index": 58.4
       }
     },
     {
@@ -806,12 +806,12 @@
         "legacy",
         "disagg"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": 111317,
-        "wow": -5768,
-        "z": -0.35,
-        "cot_index": 75.6
+        "net": 113351,
+        "wow": 2034,
+        "z": -0.09,
+        "cot_index": 76.1
       }
     },
     {
@@ -822,11 +822,11 @@
         "legacy",
         "disagg"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": 12294,
-        "wow": -4573,
-        "z": -0.54,
+        "net": 12204,
+        "wow": -90,
+        "z": 0.19,
         "cot_index": 0.0
       }
     },
@@ -838,12 +838,12 @@
         "legacy",
         "disagg"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": -5308,
-        "wow": -861,
-        "z": -0.37,
-        "cot_index": 1.9
+        "net": -3854,
+        "wow": 1454,
+        "z": 0.95,
+        "cot_index": 10.0
       }
     },
     {
@@ -854,14 +854,14 @@
         "legacy",
         "disagg"
       ],
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-21",
       "summary": {
-        "net": -66888,
-        "wow": 10798,
-        "z": 1.61,
-        "cot_index": 12.0
+        "net": -71063,
+        "wow": -4175,
+        "z": -0.25,
+        "cot_index": 9.6
       }
     }
   ],
-  "latest_report_date": "2026-12-16"
+  "latest_report_date": "2026-12-21"
 }
